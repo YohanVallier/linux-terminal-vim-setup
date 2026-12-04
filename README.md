@@ -3,7 +3,7 @@
 Um script para deixar o meu Ubuntu mais legível enquanto eu estudo: Zsh, lista com ícone, busca no histórico e um Vim com mouse e clipboard.
 
 **Status:** em desenvolvimento, para uso pessoal de estudo.  
-**Quem faz:** Yohan Vallier, iniciante. O script foi escrito com o Cursor.  
+**Quem faz:** Yohan Vallier, desenvolvedor full stack iniciante (front-end e back-end). O script foi escrito com o Cursor.  
 **Cliente:** nenhum. Eu não configuro máquina de outras pessoas como serviço.
 
 O arquivo é `configurar_terminal_vim.sh`. Antes de trocar `~/.zshrc` e `~/.vimrc`, ele copia os atuais com data e hora no nome (`~/.zshrc.bak.AAAAMMDDHHMMSS` e o equivalente do Vim).
@@ -87,7 +87,7 @@ Licença: MIT.
 | [DataForge](https://github.com/YohanVallier/DataForge) | Frente principal: praticar limpeza, ETL e um modelo simples |
 | [BeaconOps](https://github.com/YohanVallier/BeaconOps) | Exploração: verificar se uma API responde |
 | [Fábrica n8n de dados](https://github.com/YohanVallier/n8n-multi-agent-software-factory-data-science) | Exploração. O JSON publicado não executa |
-| [Fábrica n8n full stack](https://github.com/YohanVallier/n8n-multi-agent-fullstack-factory) | Exploração fora do foco. O JSON publicado não executa |
+| [Fábrica n8n full stack](https://github.com/YohanVallier/n8n-multi-agent-fullstack-factory) | Desenho de fluxo multiagente full stack. O JSON publicado não executa |
 | [VALLIERFLUX](https://github.com/YohanVallier/VALLIERFLUX) | Site de estudo |
 | [freelance_hunter](https://github.com/YohanVallier/freelance_hunter) | Ferramenta pessoal: guardar só o que eu declarar |
 | [linux-terminal-vim-setup](https://github.com/YohanVallier/linux-terminal-vim-setup) | Este repositório. Ambiente pessoal |
