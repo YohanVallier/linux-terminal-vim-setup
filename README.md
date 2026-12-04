@@ -13,7 +13,6 @@ Quantas vezes a configuração do terminal se perde ao trocar de máquina? Este 
 - Faz backup de `~/.zshrc` e `~/.vimrc` antes de trocar, com data e hora no nome (`~/.zshrc.bak.AAAAMMDDHHMMSS` e o equivalente do Vim).
 - Tenta apontar a fonte do GNOME Terminal via `dconf` e definir o Zsh como shell padrão com `chsh`.
 - `set -e` interrompe se um passo falhar.
-- Manual em texto puro em `manual_script_e_comandos.txt`.
 
 ## Stack
 
