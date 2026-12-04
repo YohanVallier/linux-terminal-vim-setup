@@ -89,7 +89,7 @@ Cabeçalho do `ls -ll`: `INODE`, `BLOCOS`, `PERMISSOES`, `LINKS`, `USUARIO`, `GR
 ## Contato
 
 - E-mail: yohanvallier01@gmail.com
-- LinkedIn: https://www.linkedin.com/in/yohan-vallier-895a342b7
+- LinkedIn: https://www.linkedin.com/in/yohan-vallier
 - Site: https://yohanvallier.github.io/VALLIERFLUX/
 
 Licença: MIT.
